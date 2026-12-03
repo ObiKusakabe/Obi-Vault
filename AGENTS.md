@@ -1,4 +1,4 @@
-# AGENTS.md — AI Onboarding Contract for `Obi-Vault`
+# AGENTS.md: AI Onboarding Contract for `Obi-Vault`
 
 Repository: `https://github.com/ObiKusakabe/Obi-Vault`  
 Default Local Path (Windows): `~/Downloads/Obi-Vault` (`$env:USERPROFILE\Downloads\Obi-Vault`)
@@ -17,7 +17,7 @@ Paste this sentence to **Antigravity** on your other PC to clone, bootstrap, ver
 
 Every AI agent operating on this repository **MUST** obey these 5 rules:
 
-1. **Public Repo Privacy:** `Obi-Vault` is a **public** repository. **NEVER** commit secrets, API keys, `.env` files, cookies, tokens, personal emails, or hardcoded local usernames (`C:\Users\<name>\...`). Always use `~/` or `$env:USERPROFILE` in configs and docs. Store machine-only private notes inside `memory/private/` (gitignored).
+1. **Public Repo Privacy:** `Obi-Vault` is a **public** repository. Never commit secrets, API keys, `.env` files, cookies, tokens, personal emails, or hardcoded local usernames (`C:\Users\<name>\...`). Always use `~/` or `$env:USERPROFILE` in configs and docs. Store machine-only private notes inside `memory/private/` (gitignored).
 2. **Never Clobber `~/.gemini/config/config.json`:** Do not hand-edit `config.json`. Register plugins exclusively via `~/.gemini/config/plugins.json` using `scripts/setup.ps1`, and give the user clickable `customization://<dir>` links to toggle plugins in the UI.
 3. **Never Kill Antigravity:** Never execute `taskkill` or `Stop-Process` on Antigravity during an active session. Plugin registration in `plugins.json` takes effect without killing the app.
 4. **Preserve Upstream Licenses:** `plugins/ui-ux-pro-max` (`nextlevelbuilder/ui-ux-pro-max-skill`) and `plugins/agent-reach` (`Panniantong/Agent-Reach`) are vendored community skills. Use `scripts/update-upstream.ps1` to refresh them cleanly.
@@ -41,7 +41,7 @@ powershell -ExecutionPolicy Bypass -File "$env:USERPROFILE\Downloads\Obi-Vault\s
 ```
 
 What `setup.ps1` does automatically:
-- Registers `<repo>\plugins` inside `~/.gemini/config/plugins.json` (preserving any other existing entries).
+- Registers `<repo>/plugins` (absolute forward-slash path) inside `~/.gemini/config/plugins.json` without removing existing entries.
 - Verifies `git`, `python`, `node`, and `yt-dlp`.
 - Installs/verifies the `agent-reach` Python CLI (`pip install git+https://github.com/Panniantong/Agent-Reach.git`).
 - Smoke-tests `ui-ux-pro-max`'s local Python search script.
@@ -62,11 +62,11 @@ Then give the user direct clickable links:
 
 ### Step 4: Guide the User to Open the Vault in Obsidian
 Instruct the user to:
-1. Open **Obsidian** → click the vault switcher (bottom-left) → **Open folder as vault** → select `Downloads\Obi-Vault`.
+1. Open **Obsidian**, click the vault switcher (bottom-left), choose **Open folder as vault**, and select `Downloads\Obi-Vault`.
 2. Open `Home.md` to verify the dashboard & wikilinks work.
-3. Enable Community Plugins (**Settings → Community plugins → Turn on community plugins**), search & install **Git** (`obsidian-git`), and configure:
+3. Enable Community Plugins (**Settings > Community plugins > Turn on community plugins**), search and install **Git** (`obsidian-git`), and configure:
    - **Auto pull on startup:** ON
-   - **Auto commit-and-sync interval:** `10` minutes (or manual via `Ctrl+P` → `Git: Commit-and-sync`)
+   - **Auto commit-and-sync interval:** `10` minutes (or manual via `Ctrl+P` > `Git: Commit-and-sync`)
    - **Pull updates on startup / Merge strategy:** `Rebase`
 
 ---
@@ -77,7 +77,8 @@ Instruct the user to:
 Obi-Vault/
 ├── Home.md                       # Obsidian Dashboard (MOC)
 ├── AGENTS.md                     # This onboarding contract
-├── README.md                     # Human quickstart guide (ID / EN)
+├── README.md                     # English quickstart guide (with ID switcher)
+├── README.id.md                  # Indonesian quickstart guide (with EN switcher)
 ├── memory/
 │   ├── preferences.md            # Personal working style & tech stack
 │   ├── lessons/
@@ -89,7 +90,7 @@ Obi-Vault/
 │   └── private/                  # Gitignored local-only notes (never pushed)
 ├── plugins/
 │   ├── obi-vault-core/           # Always-on vault bridge rule + sync-vault skill
-│   ├── harness2/                 # Propose–Probe–Compose + Experience Reflector skill
+│   ├── harness2/                 # Propose-Probe-Compose + Experience Reflector skill
 │   ├── ui-ux-pro-max/            # Vendored UI/UX design intelligence skill
 │   └── agent-reach/              # Vendored multi-platform read-only search skill
 └── scripts/

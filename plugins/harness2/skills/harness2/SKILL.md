@@ -2,25 +2,25 @@
 name: harness2
 description: >-
   Recursive agent harnessing adapted from Google Research's Harness² (arXiv:2610.14224) for Antigravity.
-  Uses task-level Propose–Probe–Compose recursion (parallel or sequential subagent probes compared via
+  Uses task-level Propose-Probe-Compose recursion (parallel or sequential subagent probes compared via
   behavioral contrasts, without ground-truth answers) and harnessing-level Experience Reflection that
   persists evidence-supported lessons and adopted harnesses into ~/Downloads/Obi-Vault/memory/.
   Use when tackling complex coding, architecture, UI/UX, or research tasks where testing multiple
   harness strategies and composing the best result beats single-pass execution.
 ---
 
-# Harness² — Recursive Agent Harnessing for Antigravity
+# Harness²: Recursive Agent Harnessing for Antigravity
 
 A **harness** is the system around the model (prompts, guardrails, memory, skills, tool guidance, scripts, subagents, plugins). **Harness²** optimizes that harness at two coupled levels without changing model weights:
 
-1. **Task-Level Recursion (`Propose → Probe → Compose`):** Propose concrete harness edits, probe them on the actual task via isolated subagents, compare **behavioral contrasts**, and compose the superior solution.
+1. **Task-Level Recursion (`Propose -> Probe -> Compose`):** Propose concrete harness edits, probe them on the actual task via isolated subagents, compare **behavioral contrasts**, and compose the superior solution.
 2. **Harnessing-Level Recursion (`Experience Reflector`):** Persist only **evidence-supported lessons** and **adopted harnesses** into `~/Downloads/Obi-Vault/memory/` so future tasks start smarter.
 
 ---
 
 ## Step 0: Seed the Improvement Harness (Memory Load)
 
-Before proposing anything, read these index files from `Obi-Vault` (progressive disclosure—read only the relevant linked notes):
+Before proposing anything, read these index files from `Obi-Vault` (progressive disclosure: read only the relevant linked notes):
 1. `~/Downloads/Obi-Vault/memory/preferences.md`
 2. `~/Downloads/Obi-Vault/memory/lessons/_index.md`
 3. `~/Downloads/Obi-Vault/memory/harnesses/_index.md`
@@ -37,11 +37,11 @@ Select the smallest budget that justifies the task complexity (state your chosen
 | :--- | :--- | :--- |
 | `parallel`, `k=1` *(default)* | Probe **1 general/invariant** + **1 domain-specific** candidate harness in parallel (2 probes), then compose | Moderate-to-complex tasks where you want high ROI without heavy token spend |
 | `parallel`, `k=2` | Probe **2 general** + **2 domain-specific** candidates in parallel (4 probes), then compose | High-stakes architecture, UI/UX systems, or ambiguous open-world problems |
-| `sequential`, `k=2..3` | Carry the composed harness and behavioral evidence through `k` successive Propose–Probe–Compose rounds | Deep iterative refinement (hard debugging, performance, rigorous specs) |
+| `sequential`, `k=2..3` | Carry the composed harness and behavioral evidence through `k` successive Propose-Probe-Compose rounds | Deep iterative refinement (hard debugging, performance, rigorous specs) |
 
 ---
 
-## Step 2: Task-Level Recursion (`Propose → Probe → Compose`)
+## Step 2: Task-Level Recursion (`Propose -> Probe -> Compose`)
 
 ### 2.1 Frame the Task & 8 Editable Harness Dimensions
 Identify which of Harness²'s 8 dimensions matter most for this task:
@@ -50,7 +50,7 @@ Identify which of Harness²'s 8 dimensions matter most for this task:
 - **Orchestration & middleware:** `subagents`, `plugins`
 
 ### 2.2 Propose (`Harness Editor`)
-Design distinct candidate harnesses (never cosmetic rewrites—each candidate must test a genuinely different hypothesis):
+Design distinct candidate harnesses (never cosmetic rewrites; each candidate must test a genuinely different hypothesis):
 - **General / Invariant Edit(s):** Broad reliability improvements (e.g., stricter verification checklist, adversarial edge-case audit, explicit failure-mode guardrails, structured decomposition).
 - **Domain-Specific Edit(s):** Tailored to the task's domain (e.g., invoking `ui-ux-pro-max` tokens & a11y checks for frontend, `agent-reach` multi-source triangulation for research, contract-first tests for backend).
 
@@ -84,5 +84,5 @@ After delivering and verifying the solution, reflect briefly:
 2. **Persist to `Obi-Vault` (Obsidian):**
    - **New Lesson:** Copy the structure from `~/Downloads/Obi-Vault/memory/lessons/_template.md` into `~/Downloads/Obi-Vault/memory/lessons/<kebab-slug>.md`, link it in `memory/lessons/_index.md`.
    - **Adopted Harness (when reusable across future tasks):** Save using `~/Downloads/Obi-Vault/memory/harnesses/_template.md` into `~/Downloads/Obi-Vault/memory/harnesses/<domain>-<slug>.md`, link it in `memory/harnesses/_index.md`.
-3. **Privacy Check:** Remember `Obi-Vault` is a **public** GitHub repo—strip any project secrets, private client names, tokens, or hardcoded usernames before writing to `memory/`.
+3. **Privacy Check:** Remember `Obi-Vault` is a **public** GitHub repo. Strip any project secrets, private client names, tokens, or hardcoded usernames before writing to `memory/`.
 4. **Sync Offer:** Let the user know what was captured in `Obi-Vault`, and run `scripts/sync.ps1` (via the `sync-vault` skill) if they want it pushed to GitHub immediately.

@@ -15,7 +15,7 @@ Manage knowledge updates and safe two-way GitHub sync for `~/Downloads/Obi-Vault
 
 Before writing or committing anything to `Obi-Vault`, verify:
 1. **Zero Secrets:** No API keys, tokens, cookies, `.env` contents, or passwords.
-2. **Zero PII / Hardcoded Paths:** Never hardcode `C:\Users\<username>\...` in docs or scripts—use `~/` or `$env:USERPROFILE`.
+2. **Zero PII / Hardcoded Paths:** Never hardcode `C:\Users\<username>\...` in docs or scripts; use `~/` or `$env:USERPROFILE`.
 3. **Private Notes Stay Local:** Any sensitive or personal-only note goes in `memory/private/` (gitignored).
 
 ## Workflow A: Pull Latest Changes Only

@@ -15,7 +15,7 @@ Back to [[Home]] | See [[memory/harnesses/_index|Adopted Harnesses]] | Template:
 ---
 
 ## Coding & Architecture
-- *(No entries yet — lessons added by Harness² or `sync-vault` will appear here.)*
+- *(No entries yet. Lessons added by Harness² or `sync-vault` will appear here.)*
 
 ## UI/UX & Frontend
 - *(No entries yet.)*
