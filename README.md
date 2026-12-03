@@ -10,10 +10,7 @@
 - **`plugins/harness2`** — Adaptasi *Google Research Harness²* untuk Antigravity (*Propose–Probe–Compose* paralel/sekuensial + *Experience Reflector* ke Obsidian).
 - **`plugins/ui-ux-pro-max`** — Design intelligence lokal (50+ gaya UI, 190+ palet warna, font pairings, UX guidelines, stack guides) dari `nextlevelbuilder/ui-ux-pro-max-skill`.
 - **`plugins/agent-reach`** — Akses baca & riset lintas platform (Web, YouTube transcript, GitHub, Reddit, X, dll.) dari `Panniantong/Agent-Reach`.
-- **`memory/`** — Graph pengetahuan Obsidian berisi preferensi kerja (`preferences.md`), pelajaran berbasis bukti (`lessons/`), dan template harness yang terbukti efektif (`harnesses/`).
-
-> [!WARNING]
-> **Repositori ini bersifat PUBLIC.** Jangan pernah menyimpan API key, password, `.env`, cookie, atau data sensitif ke dalam repo. Gunakan folder `memory/private/` (sudah di-`.gitignore`) untuk catatan lokal yang tidak boleh ter-push ke GitHub.
+- **`memory/`** — Graph pengetahuan Obsidian berisi preferensi kerja (`preferences.md`), pelajaran berbasis bukti (`lessons/`), dan template harness yang terbukti efektif (`harnesses/`). Catatan lokal pribadi bisa ditaruh di `memory/private/` (otomatis di-ignore Git).
 
 ---
 
