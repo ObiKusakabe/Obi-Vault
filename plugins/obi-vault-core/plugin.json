@@ -1,0 +1,13 @@
+{
+  "name": "obi-vault-core",
+  "displayName": "Obi Vault Core",
+  "version": "1.0.0",
+  "description": "Connects Antigravity to the local Obi-Vault Obsidian vault for shared preferences, Harness² memory, and cross-PC GitHub sync.",
+  "author": "ObiKusakabe",
+  "repository": "https://github.com/ObiKusakabe/Obi-Vault",
+  "suggestedPrompts": [
+    "Sync my Obi-Vault with GitHub",
+    "Review my saved preferences and lessons in Obi-Vault",
+    "Capture what we just learned as a lesson in Obi-Vault"
+  ]
+}

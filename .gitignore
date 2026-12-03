@@ -1,0 +1,29 @@
+# Obsidian local UI state (prevents merge conflicts between PCs)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+.trash/
+
+# Private notes & secrets (NEVER commit to public repo!)
+memory/private/
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+*cookies*.json
+
+# Python & Node build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

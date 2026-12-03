@@ -1,0 +1,13 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "version": "1.0.0",
+  "description": "Offline local UI/UX design intelligence (styles, product palettes, font pairings, UX guidelines, icons, charts, and stack guides) vendored from nextlevelbuilder/ui-ux-pro-max-skill.",
+  "author": "nextlevelbuilder (vendored in Obi-Vault)",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "suggestedPrompts": [
+    "Design a modern SaaS dashboard layout and color tokens using ui-ux-pro-max",
+    "Audit this frontend page for accessibility, typography, and UX anti-patterns",
+    "Generate a complete design system (palette, fonts, spacing) for my web app"
+  ]
+}

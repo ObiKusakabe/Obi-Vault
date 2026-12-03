@@ -1,0 +1,13 @@
+{
+  "name": "harness2",
+  "displayName": "Harness² Recursive Agent",
+  "version": "1.0.0",
+  "description": "Antigravity adaptation of Google Research's Harness²: Propose–Probe–Compose recursive task optimization with persistent Obsidian Experience Reflector.",
+  "author": "ObiKusakabe",
+  "repository": "https://github.com/ObiKusakabe/Obi-Vault",
+  "suggestedPrompts": [
+    "Use harness2 in parallel mode (k=2) to solve this complex task",
+    "Run a sequential harness2 refinement loop on this architecture",
+    "Reflect on this session and save an adopted harness to Obi-Vault"
+  ]
+}

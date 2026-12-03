@@ -1,0 +1,13 @@
+{
+  "name": "agent-reach",
+  "displayName": "Agent Reach",
+  "version": "1.6.1",
+  "description": "Read-only multi-platform internet search and content extraction skill (Web, YouTube transcripts, GitHub, Reddit, X, and more) vendored from Panniantong/Agent-Reach.",
+  "author": "Panniantong (vendored in Obi-Vault)",
+  "repository": "https://github.com/Panniantong/Agent-Reach",
+  "suggestedPrompts": [
+    "Check available Agent Reach channels and diagnostics on this PC",
+    "Fetch and summarize the transcript of this YouTube video using agent-reach",
+    "Search recent Reddit or GitHub discussions on this topic using agent-reach"
+  ]
+}
