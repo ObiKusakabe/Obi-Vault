@@ -16,7 +16,8 @@ try {
         throw "Not a git repository: $RepoRoot"
     }
 
-    $branch = (& git rev-parse --abbrev-ref HEAD).Trim()
+    $branch = (& git branch --show-current).Trim()
+    if ([string]::IsNullOrWhiteSpace($branch)) { $branch = 'main' }
     $remotes = @(& git remote)
     $hasOrigin = $remotes -contains 'origin'
 
