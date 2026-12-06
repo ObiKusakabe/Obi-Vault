@@ -1,0 +1,13 @@
+{
+  "name": "master-prompt",
+  "displayName": "Master Prompt",
+  "version": "1.0.0",
+  "description": "Rewrite rough draft prompts into stronger, more ambitious, context-grounded prompts for review before execution.",
+  "author": "ObiKusakabe",
+  "repository": "https://github.com/ObiKusakabe/Obi-Vault",
+  "suggestedPrompts": [
+    "Master prompt: add a pricing section with three plans",
+    "Rewrite this rough prompt before executing it",
+    "Sharpen my prompt with concrete goals, constraints, and verification steps"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "svgsmith",
+  "displayName": "SVGSmith Vectorizer",
+  "version": "1.0.0",
+  "description": "Convert raster images (PNG, JPG, WebP) into clean, editable SVG vectors locally using svgsmith (VTracer + Potrace) with automatic quality self-verification and Windows-native resvg rendering.",
+  "author": "ObiKusakabe",
+  "repository": "https://github.com/ObiKusakabe/Obi-Vault",
+  "suggestedPrompts": [
+    "Convert this logo PNG to a clean editable SVG",
+    "Vectorize this icon with a transparent background",
+    "Trace this illustration to SVG and verify the result visually"
+  ]
+}
