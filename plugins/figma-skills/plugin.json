@@ -1,0 +1,13 @@
+{
+    "name":  "figma-skills",
+    "displayName":  "Figma Agent Skills",
+    "version":  "2.2.263",
+    "description":  "Official Figma agent skills vendored from figma/mcp-server-guide: figma-use, figma-design-to-code, figma-generate-design, figma-code-connect, prototyping, motion, FigJam, and Slides workflows.",
+    "author":  "Figma (vendored by ObiKusakabe)",
+    "repository":  "https://github.com/figma/mcp-server-guide",
+    "suggestedPrompts":  [
+                             "Implement this Figma frame into clean frontend code using figma-design-to-code",
+                             "Map our React components to Figma via Code Connect",
+                             "Generate or edit UI layers in Figma using figma-use"
+                         ]
+}

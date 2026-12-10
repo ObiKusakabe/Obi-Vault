@@ -13,6 +13,9 @@ My personal Obsidian vault and Antigravity setup synced through GitHub. The goal
 - `plugins/harness2`: Antigravity adaptation of Google Research's Harness² (`Propose-Probe-Compose` workflows plus an Experience Reflector that writes lessons into Obsidian).
 - `plugins/ui-ux-pro-max`: local UI/UX design database and Python BM25 search script vendored from `nextlevelbuilder/ui-ux-pro-max-skill`.
 - `plugins/agent-reach`: read-only multi-platform search and reading skill (Web, YouTube transcripts, GitHub, Reddit, X, etc.) vendored from `Panniantong/Agent-Reach`.
+- `plugins/stitch-skills`: official Google Labs Stitch MCP skills (16 skills for screen generation, `DESIGN.md` extraction, React/shadcn/React Native/Remotion builds, and prompt enhancement) vendored from `google-labs-code/stitch-skills`.
+- `plugins/figma-skills`: official Figma agent skills (18 skills for `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, and Slides) vendored from `figma/mcp-server-guide`.
+- `plugins/craft-skills`: Storytold Craft / FigCraft agent skills (19 skills including `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, and the Storytold router) vendored from `hermes-pro/storytold-skills`.
 - `memory/`: Obsidian notes for working preferences (`preferences.md`), evidence-backed lessons (`lessons/`), and reusable domain harnesses (`harnesses/`). Local-only notes go in `memory/private/` (gitignored).
 
 ## Setup on Another Windows PC
@@ -54,7 +57,7 @@ Open Antigravity on the second PC and paste this prompt:
   # or with a custom commit message:
   .\scripts\sync.ps1 -Message "harness2: add new lesson"
   ```
-- **Refresh vendored skills (`ui-ux-pro-max` and `agent-reach`):**
+- **Refresh vendored skills (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`):**
   ```powershell
   .\scripts\update-upstream.ps1
   ```

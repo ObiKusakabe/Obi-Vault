@@ -20,7 +20,7 @@ Every AI agent operating on this repository **MUST** obey these 5 rules:
 1. **Public Repo Privacy:** `Obi-Vault` is a **public** repository. Never commit secrets, API keys, `.env` files, cookies, tokens, personal emails, or hardcoded local usernames (`C:\Users\<name>\...`). Always use `~/` or `$env:USERPROFILE` in configs and docs. Store machine-only private notes inside `memory/private/` (gitignored).
 2. **Never Clobber `~/.gemini/config/config.json`:** Do not hand-edit `config.json`. Register plugins exclusively via `~/.gemini/config/plugins.json` using `scripts/setup.ps1`, and give the user clickable `customization://<dir>` links to toggle plugins in the UI.
 3. **Never Kill Antigravity:** Never execute `taskkill` or `Stop-Process` on Antigravity during an active session. Plugin registration in `plugins.json` takes effect without killing the app.
-4. **Preserve Upstream Licenses:** `plugins/ui-ux-pro-max` (`nextlevelbuilder/ui-ux-pro-max-skill`) and `plugins/agent-reach` (`Panniantong/Agent-Reach`) are vendored community skills. Use `scripts/update-upstream.ps1` to refresh them cleanly.
+4. **Preserve Upstream Licenses:** Vendored community skills under `plugins/` (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`) keep their upstream `LICENSE` files. Use `scripts/update-upstream.ps1` to refresh them cleanly.
 5. **Safe Git Sync:** Always pull with rebase (`scripts/sync.ps1`) before pushing so edits made on PC 1 and PC 2 (via CLI or Obsidian Git) merge cleanly without overwriting work.
 
 ---
@@ -92,7 +92,10 @@ Obi-Vault/
 │   ├── obi-vault-core/           # Always-on vault bridge rule + sync-vault skill
 │   ├── harness2/                 # Propose-Probe-Compose + Experience Reflector skill
 │   ├── ui-ux-pro-max/            # Vendored UI/UX design intelligence skill
-│   └── agent-reach/              # Vendored multi-platform read-only search skill
+│   ├── agent-reach/              # Vendored multi-platform read-only search skill
+│   ├── stitch-skills/            # Vendored Google Stitch MCP agent skills
+│   ├── figma-skills/             # Vendored Figma MCP agent skills
+│   └── craft-skills/             # Vendored Storytold Craft / FigCraft agent skills
 └── scripts/
     ├── setup.ps1                 # Windows PC bootstrap
     ├── sync.ps1                  # Hybrid Git pull/commit/push helper

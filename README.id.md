@@ -13,6 +13,9 @@ Obsidian vault sekaligus repo pribadi buat nyimpan dan sinkronin setup **Antigra
 - `plugins/harness2`: adaptasi Harness² dari Google Research untuk Antigravity (`Propose-Probe-Compose` plus Experience Reflector yang menyimpan lesson ke Obsidian).
 - `plugins/ui-ux-pro-max`: database desain UI/UX lokal dan script pencarian Python BM25 dari `nextlevelbuilder/ui-ux-pro-max-skill`.
 - `plugins/agent-reach`: skill baca dan riset lintas platform (Web, transkrip YouTube, GitHub, Reddit, X, dll.) dari `Panniantong/Agent-Reach`.
+- `plugins/stitch-skills`: skill resmi Google Labs untuk Stitch MCP (16 skill untuk generate screen, ekstrak `DESIGN.md`, konversi ke React/shadcn/React Native/Remotion, dan optimasi prompt) dari `google-labs-code/stitch-skills`.
+- `plugins/figma-skills`: skill resmi Figma (18 skill meliputi `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, dan Slides) dari `figma/mcp-server-guide`.
+- `plugins/craft-skills`: skill Storytold Craft / FigCraft (19 skill termasuk `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, dan router Storytold) dari `hermes-pro/storytold-skills`.
 - `memory/`: catatan Obsidian untuk preferensi kerja (`preferences.md`), pelajaran berbasis bukti (`lessons/`), dan template harness (`harnesses/`). Catatan lokal pribadi ditaruh di `memory/private/` (otomatis di-ignore Git).
 
 ## Cara Pasang di PC Windows Lain
@@ -54,7 +57,7 @@ Buka Antigravity di PC kedua lalu paste kalimat ini:
   # atau dengan pesan commit sendiri:
   .\scripts\sync.ps1 -Message "harness2: tambah lesson baru"
   ```
-- **Update skill upstream (`ui-ux-pro-max` dan `agent-reach`):**
+- **Update skill upstream (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`):**
   ```powershell
   .\scripts\update-upstream.ps1
   ```

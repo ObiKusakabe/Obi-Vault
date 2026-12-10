@@ -1,0 +1,13 @@
+{
+    "name":  "craft-skills",
+    "displayName":  "Storytold Craft Skills (FigCraft)",
+    "version":  "0.4.0",
+    "description":  "Storytold Crafting Apps agent skills vendored from hermes-pro/storytold-skills: FigCraft UI/UX design \u0026 prototyping plus PhotoCraft, VectorCraft, DesignCraft, DeckCraft, FilmCraft, EffectCraft, and the Storytold router.",
+    "author":  "Storytold (vendored by ObiKusakabe)",
+    "repository":  "https://github.com/hermes-pro/storytold-skills",
+    "suggestedPrompts":  [
+                             "Design a responsive mobile UI mockup in FigCraft with components and variables",
+                             "Inspect the active FigCraft frame and export clean component code",
+                             "Route a creative design task to the right Storytold Craft app"
+                         ]
+}

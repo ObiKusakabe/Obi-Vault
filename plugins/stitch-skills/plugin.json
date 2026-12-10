@@ -1,0 +1,13 @@
+{
+    "name":  "stitch-skills",
+    "displayName":  "Google Stitch Skills",
+    "version":  "1.0.0",
+    "description":  "Official Google Labs agent skills for Google Stitch MCP: generate/edit screens, extract DESIGN.md, convert designs to React/shadcn/React Native/Remotion, prompt enhancement, and autonomous stitch-loop workflows.",
+    "author":  "Google Labs (vendored by ObiKusakabe)",
+    "repository":  "https://github.com/google-labs-code/stitch-skills",
+    "suggestedPrompts":  [
+                             "Extract a DESIGN.md design system contract from my Stitch project",
+                             "Generate a Stitch UI screen and convert it into React + shadcn/ui components",
+                             "Enhance my UI prompt before generating screens in Stitch"
+                         ]
+}
