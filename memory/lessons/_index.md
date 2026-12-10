@@ -18,7 +18,9 @@ Back to [[Home]] | See [[memory/harnesses/_index|Adopted Harnesses]] | Template:
 - [[memory/lessons/drawio-xml-hierarchy-validation|Draw.io XML Use Case Hierarchy and Automated Validation]]
 
 ## UI/UX & Frontend
-- *(No entries yet.)*
+- [[memory/lessons/figcraft-svg-vector-centering-and-clip-pitfalls|FigCraft MCP Vector Centering, Outlined Capsule Charts, and Shadow Clipping]]
+- [[memory/lessons/soft-neobrutalism-mobile-design-system-patterns|Soft Neo-Brutalism Mobile Design System and Golden-Master-First Mass-Apply]]
+- [[memory/lessons/figcraft-interactive-prototyping-scroll-and-export-limits|FigCraft Mobile Prototyping: Sticky Nav, Scroll Overflow, and Export Limits]]
 
 ## Research & Information Gathering
 - *(No entries yet.)*
