@@ -3,7 +3,7 @@ tags:
   - preferences
   - memory
   - core
-updated: 2026-12-03
+updated: 2026-12-10
 ---
 
 # Work Preferences & Tech Stack
@@ -15,6 +15,7 @@ updated: 2026-12-03
 - **Tone:** Natural and human, like a real developer writing notes. Skip generic AI filler, dramatic warning callouts, and promotional buzzwords.
 - **Punctuation:** Never use em-dashes (long dashes) or en-dashes. Use commas, colons, parentheses, periods, or normal hyphens (`-`) instead.
 - **Decision making:** Clarify ambiguities before making major architectural assumptions; offer a clear recommended option first.
+- **Obi-Vault material approval:** Whenever an AI agent needs or is asked to use `Obi-Vault`, first list the candidate notes, lessons, or harnesses available in the vault and ask the user which materials they approve to use before loading and applying them.
 
 ## Environment & Tooling
 - **Operating System:** Windows (both primary and secondary PCs), PowerShell.
