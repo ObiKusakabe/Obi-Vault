@@ -7,6 +7,29 @@
 
 Obsidian vault sekaligus repo pribadi buat nyimpan dan sinkronin setup **Antigravity** lewat GitHub. Tujuannya simpel: skill, preferensi kerja, dan catatan pembelajaran di semua PC Windows tetap sama.
 
+## Instalasi Cepat (Skills via `npx`)
+
+Tidak perlu publish ke npm. Siapa saja bisa memasang skill satuan maupun seluruh koleksi ke Antigravity, Claude Code, Codex, Cursor, dan agen kompatibel lainnya memakai CLI standar `skills`:
+
+```bash
+# Lihat daftar semua skill yang tersedia
+npx skills add ObiKusakabe/Obi-Vault --list
+
+# Pilih interaktif (centang skill yang mau dipasang)
+npx skills add ObiKusakabe/Obi-Vault
+
+# Pasang skill tertentu
+npx skills add ObiKusakabe/Obi-Vault --skill harness2 master-prompt svgsmith
+
+# Pasang semua skill secara global (-g) ke agen yang terdeteksi
+npx skills add ObiKusakabe/Obi-Vault --all -g
+
+# Pilih agen target secara manual
+npx skills add ObiKusakabe/Obi-Vault --skill nestjs -g -a claude-code -a codex
+```
+
+Mode global (`-g`) menyimpan satu salinan utama di `~/.agents/skills/` lalu membuat symlink (atau fallback copy jika symlink tidak aktif di Windows) ke folder skill global tiap agen. Catatan: `sync-vault` khusus untuk vault pribadi `Obi-Vault`, sedangkan skill lainnya portable.
+
 ## Isi Vault
 
 - `plugins/obi-vault-core`: menghubungkan Antigravity ke vault ini (`rules/AGENTS.md`) plus skill `sync-vault`.

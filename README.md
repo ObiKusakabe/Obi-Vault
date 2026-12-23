@@ -7,6 +7,29 @@
 
 My personal Obsidian vault and Antigravity setup synced through GitHub. The goal is simple: keep the same skills, preferences, and learned notes across all my Windows machines.
 
+## Quick Install (Skills via `npx`)
+
+No npm publish required. Anyone can install individual skills or the whole collection into Antigravity, Claude Code, Codex, Cursor, and other compatible agents using the standard `skills` CLI:
+
+```bash
+# List all available skills
+npx skills add ObiKusakabe/Obi-Vault --list
+
+# Interactive picker (choose which skills to install)
+npx skills add ObiKusakabe/Obi-Vault
+
+# Install specific skill(s)
+npx skills add ObiKusakabe/Obi-Vault --skill harness2 master-prompt svgsmith
+
+# Install all skills globally (-g) across detected agents
+npx skills add ObiKusakabe/Obi-Vault --all -g
+
+# Target specific agent(s) manually
+npx skills add ObiKusakabe/Obi-Vault --skill nestjs -g -a claude-code -a codex
+```
+
+Global installs (`-g`) store a single shared copy under `~/.agents/skills/` and symlink (or copy if symlinks are unavailable) into each agent's own global skills directory. Note: `sync-vault` is specific to the personal `Obi-Vault` repo; the other skills are portable.
+
 ## What's Inside
 
 - `plugins/obi-vault-core`: connects Antigravity to this vault (`rules/AGENTS.md`) and includes the `sync-vault` skill.

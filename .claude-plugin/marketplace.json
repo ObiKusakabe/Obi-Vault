@@ -1,0 +1,68 @@
+{
+  "name": "obi-vault",
+  "owner": {
+    "name": "ObiKusakabe",
+    "url": "https://github.com/ObiKusakabe/Obi-Vault"
+  },
+  "metadata": {
+    "description": "Curated cross-device skills and plugins for Antigravity, Claude Code, Codex, Cursor, and other coding agents.",
+    "repository": "https://github.com/ObiKusakabe/Obi-Vault"
+  },
+  "plugins": [
+    {
+      "name": "obi-vault-core",
+      "source": "./plugins/obi-vault-core",
+      "description": "Connects Antigravity to the local Obi-Vault Obsidian vault for shared preferences, memory, and GitHub sync."
+    },
+    {
+      "name": "harness2",
+      "source": "./plugins/harness2",
+      "description": "Antigravity adaptation of Google Research's Harness²: Propose-Probe-Compose workflows with persistent Experience Reflector."
+    },
+    {
+      "name": "master-prompt",
+      "source": "./plugins/master-prompt",
+      "description": "Rewrite rough draft prompts into stronger, context-grounded prompts for review before execution."
+    },
+    {
+      "name": "svgsmith",
+      "source": "./plugins/svgsmith",
+      "description": "Convert raster images (PNG, JPG, WebP) into clean, editable SVG vectors locally using VTracer and Potrace."
+    },
+    {
+      "name": "nestjs",
+      "source": "./plugins/nestjs",
+      "description": "Official NestJS agent skills vendored from nestjs/agent-skills."
+    },
+    {
+      "name": "ppt-and-image-to-md",
+      "source": "./plugins/ppt-and-image-to-md",
+      "description": "Convert PPT/PPTX slide decks to structured Markdown with no-omission text extraction and auditing."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./plugins/ui-ux-pro-max",
+      "description": "Offline UI/UX design intelligence vendored from nextlevelbuilder/ui-ux-pro-max-skill."
+    },
+    {
+      "name": "agent-reach",
+      "source": "./plugins/agent-reach",
+      "description": "Read-only multi-platform internet search and reading skill vendored from Panniantong/Agent-Reach."
+    },
+    {
+      "name": "stitch-skills",
+      "source": "./plugins/stitch-skills",
+      "description": "Official Google Labs Stitch MCP skills vendored from google-labs-code/stitch-skills."
+    },
+    {
+      "name": "figma-skills",
+      "source": "./plugins/figma-skills",
+      "description": "Official Figma agent skills vendored from figma/mcp-server-guide."
+    },
+    {
+      "name": "craft-skills",
+      "source": "./plugins/craft-skills",
+      "description": "Storytold Craft / FigCraft agent skills vendored from hermes-pro/storytold-skills."
+    }
+  ]
+}
