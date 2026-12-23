@@ -16,6 +16,10 @@ Obsidian vault sekaligus repo pribadi buat nyimpan dan sinkronin setup **Antigra
 - `plugins/stitch-skills`: skill resmi Google Labs untuk Stitch MCP (16 skill untuk generate screen, ekstrak `DESIGN.md`, konversi ke React/shadcn/React Native/Remotion, dan optimasi prompt) dari `google-labs-code/stitch-skills`.
 - `plugins/figma-skills`: skill resmi Figma (18 skill meliputi `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, dan Slides) dari `figma/mcp-server-guide`.
 - `plugins/craft-skills`: skill Storytold Craft / FigCraft (19 skill termasuk `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, dan router Storytold) dari `hermes-pro/storytold-skills`.
+- `plugins/master-prompt`: membantu menulis ulang prompt kasar menjadi prompt yang lebih tajam dan terstruktur sebelum dieksekusi.
+- `plugins/svgsmith`: skill vektorisasi gambar raster ke SVG secara lokal menggunakan VTracer + Potrace dengan verifikasi visual.
+- `plugins/nestjs`: skill resmi NestJS (6 skill: `nestjs`, `nestjs-feature`, `nestjs-auth`, `nestjs-data`, `nestjs-testing`, `nestjs-production`) dari `nestjs/agent-skills`.
+- `plugins/ppt-and-image-to-md`: skill konversi PPT/PPTX ke Markdown terstruktur dengan ekstraksi teks lengkap dan audit kelengkapan dari `mebusw/ppt-and-image-to-md`.
 - `memory/`: catatan Obsidian untuk preferensi kerja (`preferences.md`), pelajaran berbasis bukti (`lessons/`), dan template harness (`harnesses/`). Catatan lokal pribadi ditaruh di `memory/private/` (otomatis di-ignore Git).
 
 ## Cara Pasang di PC Windows Lain
@@ -65,3 +69,18 @@ Buka Antigravity di PC kedua lalu paste kalimat ini:
 ## Menambah Skill atau Plugin Baru
 
 Buat folder baru di `plugins/<nama-plugin>/` berisi `plugin.json` dan `skills/<nama-skill>/SKILL.md`, lalu jalankan `.\scripts\sync.ps1`. Setelah PC lain melakukan pull, Antigravity langsung mendeteksi plugin barunya.
+
+## Kredit & Lisensi Upstream
+
+Skill pihak ketiga yang disalin atau diadaptasi di repository ini tetap menjadi hak cipta pembuat aslinya dan mengikuti lisensi upstream masing-masing:
+
+| Plugin | Repository Upstream | Pembuat / Organisasi | Lisensi |
+| --- | --- | --- | --- |
+| `plugins/nestjs` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) | NestJS | MIT (`plugins/nestjs/LICENSE`) |
+| `plugins/ppt-and-image-to-md` | [mebusw/ppt-and-image-to-md](https://github.com/mebusw/ppt-and-image-to-md) | JackyShen (mebusw) | Tidak ada file LICENSE di upstream |
+| `plugins/ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | nextlevelbuilder | Lihat `plugins/ui-ux-pro-max/LICENSE` |
+| `plugins/agent-reach` | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Panniantong | Lihat `plugins/agent-reach/LICENSE` |
+| `plugins/stitch-skills` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs | Lihat `plugins/stitch-skills/LICENSE` |
+| `plugins/figma-skills` | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Figma | Lihat repository upstream |
+| `plugins/craft-skills` | [hermes-pro/storytold-skills](https://github.com/hermes-pro/storytold-skills) | Storytold / hermes-pro | Lihat `plugins/craft-skills/LICENSE` |
+| `plugins/harness2` | Adaptasi dari Harness² (`arXiv:2610.14224`) | Google Research | Adaptasi riset |

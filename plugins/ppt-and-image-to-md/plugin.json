@@ -1,0 +1,12 @@
+﻿{
+  "name": "ppt-and-image-to-md",
+  "displayName": "PPT and Image to Markdown",
+  "version": "1.0.0",
+  "description": "Convert PPT/PPTX slide decks to structured Markdown with faithful, no-omission text extraction, table preservation, and completeness auditing. Vendored from mebusw/ppt-and-image-to-md.",
+  "author": "JackyShen (mebusw, vendored in Obi-Vault)",
+  "repository": "https://github.com/mebusw/ppt-and-image-to-md",
+  "suggestedPrompts": [
+    "Convert this PPTX slide deck to structured Markdown",
+    "Extract all text and tables from these slides without omitting anything"
+  ]
+}

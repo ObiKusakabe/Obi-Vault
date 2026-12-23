@@ -16,6 +16,10 @@ My personal Obsidian vault and Antigravity setup synced through GitHub. The goal
 - `plugins/stitch-skills`: official Google Labs Stitch MCP skills (16 skills for screen generation, `DESIGN.md` extraction, React/shadcn/React Native/Remotion builds, and prompt enhancement) vendored from `google-labs-code/stitch-skills`.
 - `plugins/figma-skills`: official Figma agent skills (18 skills for `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, and Slides) vendored from `figma/mcp-server-guide`.
 - `plugins/craft-skills`: Storytold Craft / FigCraft agent skills (19 skills including `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, and the Storytold router) vendored from `hermes-pro/storytold-skills`.
+- `plugins/master-prompt`: rewrites rough draft prompts into stronger, context-grounded prompts for review before execution.
+- `plugins/svgsmith`: local raster-to-SVG vectorization skill using VTracer + Potrace with visual self-verification.
+- `plugins/nestjs`: official NestJS agent skills (6 skills: `nestjs`, `nestjs-feature`, `nestjs-auth`, `nestjs-data`, `nestjs-testing`, `nestjs-production`) vendored from `nestjs/agent-skills`.
+- `plugins/ppt-and-image-to-md`: faithful PPT/PPTX-to-Markdown extraction skill with layout-aware assembly and completeness auditing vendored from `mebusw/ppt-and-image-to-md`.
 - `memory/`: Obsidian notes for working preferences (`preferences.md`), evidence-backed lessons (`lessons/`), and reusable domain harnesses (`harnesses/`). Local-only notes go in `memory/private/` (gitignored).
 
 ## Setup on Another Windows PC
@@ -65,3 +69,18 @@ Open Antigravity on the second PC and paste this prompt:
 ## Adding New Skills or Plugins
 
 Create a new folder under `plugins/<plugin-name>/` with a `plugin.json` and `skills/<skill-name>/SKILL.md`, then run `.\scripts\sync.ps1`. Once the other PC pulls the changes, Antigravity picks up the new plugin automatically.
+
+## Credits & Upstream Licenses
+
+Third-party skills vendored or adapted in this repository remain the property of their respective authors and are subject to their upstream licenses:
+
+| Plugin | Upstream Repository | Author / Organization | License |
+| --- | --- | --- | --- |
+| `plugins/nestjs` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) | NestJS | MIT (`plugins/nestjs/LICENSE`) |
+| `plugins/ppt-and-image-to-md` | [mebusw/ppt-and-image-to-md](https://github.com/mebusw/ppt-and-image-to-md) | JackyShen (mebusw) | No LICENSE file upstream |
+| `plugins/ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | nextlevelbuilder | See `plugins/ui-ux-pro-max/LICENSE` |
+| `plugins/agent-reach` | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Panniantong | See `plugins/agent-reach/LICENSE` |
+| `plugins/stitch-skills` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs | See `plugins/stitch-skills/LICENSE` |
+| `plugins/figma-skills` | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Figma | See upstream repository |
+| `plugins/craft-skills` | [hermes-pro/storytold-skills](https://github.com/hermes-pro/storytold-skills) | Storytold / hermes-pro | See `plugins/craft-skills/LICENSE` |
+| `plugins/harness2` | Adapted from Harness² (`arXiv:2610.14224`) | Google Research | Research adaptation |
