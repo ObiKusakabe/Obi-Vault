@@ -39,6 +39,8 @@ Global installs (`-g`) store a single shared copy under `~/.agents/skills/` and 
 - `plugins/stitch-skills`: official Google Labs Stitch MCP skills (16 skills for screen generation, `DESIGN.md` extraction, React/shadcn/React Native/Remotion builds, and prompt enhancement) vendored from `google-labs-code/stitch-skills`.
 - `plugins/figma-skills`: official Figma agent skills (18 skills for `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, and Slides) vendored from `figma/mcp-server-guide`.
 - `plugins/craft-skills`: Storytold Craft / FigCraft agent skills (19 skills including `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, and the Storytold router) vendored from `hermes-pro/storytold-skills`.
+- `plugins/ui-skills`: design engineering agent skills (16 skills including `baseline-ui`, `improve-ui`, `fixing-accessibility`, `fixing-motion-performance`, `fixing-metadata`, `create-design-md`, `extract-taste`, `refine-taste`, canvas, and software media tools) vendored from `ibelick/skills` (`ui-skills.com`).
+- `plugins/taste-skill`: Taste Skill 2.6 frontend design and copywriting skills (`design-taste-frontend` and `taste-copywriting` with art direction, component assets, and local responsive browser verification) vendored from `Leonxlnx/taste-skill`.
 - `plugins/master-prompt`: rewrites rough draft prompts into stronger, context-grounded prompts for review before execution.
 - `plugins/svgsmith`: local raster-to-SVG vectorization skill using VTracer + Potrace with visual self-verification.
 - `plugins/nestjs`: official NestJS agent skills (6 skills: `nestjs`, `nestjs-feature`, `nestjs-auth`, `nestjs-data`, `nestjs-testing`, `nestjs-production`) vendored from `nestjs/agent-skills`.
@@ -84,7 +86,7 @@ Open Antigravity on the second PC and paste this prompt:
   # or with a custom commit message:
   .\scripts\sync.ps1 -Message "harness2: add new lesson"
   ```
-- **Refresh vendored skills (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`):**
+- **Refresh vendored skills (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`, `ui-skills`, `taste-skill`):**
   ```powershell
   .\scripts\update-upstream.ps1
   ```
@@ -106,4 +108,6 @@ Third-party skills vendored or adapted in this repository remain the property of
 | `plugins/stitch-skills` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs | See `plugins/stitch-skills/LICENSE` |
 | `plugins/figma-skills` | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Figma | See upstream repository |
 | `plugins/craft-skills` | [hermes-pro/storytold-skills](https://github.com/hermes-pro/storytold-skills) | Storytold / hermes-pro | See `plugins/craft-skills/LICENSE` |
+| `plugins/ui-skills` | [ibelick/skills](https://github.com/ibelick/skills) | Julien Thibeaut (ibelick) | MIT (`plugins/ui-skills/LICENSE`) |
+| `plugins/taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Leonxlnx | MIT (`plugins/taste-skill/LICENSE`) |
 | `plugins/harness2` | Adapted from Harness² (`arXiv:2610.14224`) | Google Research | Research adaptation |

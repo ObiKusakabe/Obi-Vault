@@ -32,6 +32,8 @@ Registered globally via `~/.gemini/config/plugins.json`:
 | **Harness²** | `plugins/harness2/` | Recursive Propose-Probe-Compose optimization + persistent Experience Reflector |
 | **UI/UX Pro Max** | `plugins/ui-ux-pro-max/` | Local offline BM25 design intelligence (styles, palettes, fonts, UX rules, stacks) |
 | **Agent Reach** | `plugins/agent-reach/` | Read-only multi-platform web/YouTube/GitHub/social search & reading CLI skill |
+| **UI Skills** | `plugins/ui-skills/` | 16 design engineering skills from `ibelick/skills` (`ui-skills.com`) |
+| **Taste Skill** | `plugins/taste-skill/` | Taste Skill 2.6 frontend design & copywriting skills from `Leonxlnx/taste-skill` |
 
 ---
 

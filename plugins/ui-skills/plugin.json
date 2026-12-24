@@ -1,0 +1,13 @@
+{
+    "name":  "ui-skills",
+    "displayName":  "UI Skills (Ibelick)",
+    "version":  "0.1.0",
+    "description":  "Design engineering agent skills (baseline-ui, improve-ui, fixing-accessibility, fixing-motion-performance, fixing-metadata, create-design-md, extract-taste, refine-taste, canvas, and software media tools) vendored from ibelick/skills (ui-skills.com).",
+    "author":  "Julien Thibeaut / ibelick (vendored in Obi-Vault)",
+    "repository":  "https://github.com/ibelick/skills",
+    "suggestedPrompts":  [
+                             "Review and improve this interface using baseline-ui and improve-ui",
+                             "Audit and fix accessibility and motion performance issues in this component",
+                             "Extract design taste and create a DESIGN.md from this reference"
+                         ]
+}

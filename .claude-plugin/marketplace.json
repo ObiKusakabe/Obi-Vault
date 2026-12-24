@@ -63,6 +63,16 @@
       "name": "craft-skills",
       "source": "./plugins/craft-skills",
       "description": "Storytold Craft / FigCraft agent skills vendored from hermes-pro/storytold-skills."
+    },
+    {
+      "name": "ui-skills",
+      "source": "./plugins/ui-skills",
+      "description": "Design engineering agent skills (16 skills) vendored from ibelick/skills (ui-skills.com)."
+    },
+    {
+      "name": "taste-skill",
+      "source": "./plugins/taste-skill",
+      "description": "Taste Skill 2.6 frontend design and copywriting skills vendored from Leonxlnx/taste-skill."
     }
   ]
 }

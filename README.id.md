@@ -39,6 +39,8 @@ Mode global (`-g`) menyimpan satu salinan utama di `~/.agents/skills/` lalu memb
 - `plugins/stitch-skills`: skill resmi Google Labs untuk Stitch MCP (16 skill untuk generate screen, ekstrak `DESIGN.md`, konversi ke React/shadcn/React Native/Remotion, dan optimasi prompt) dari `google-labs-code/stitch-skills`.
 - `plugins/figma-skills`: skill resmi Figma (18 skill meliputi `figma-use`, `figma-design-to-code`, Code Connect, prototyping, motion, FigJam, dan Slides) dari `figma/mcp-server-guide`.
 - `plugins/craft-skills`: skill Storytold Craft / FigCraft (19 skill termasuk `figcraft`, `photocraft`, `vectorcraft`, `designcraft`, dan router Storytold) dari `hermes-pro/storytold-skills`.
+- `plugins/ui-skills`: skill design engineering (16 skill termasuk `baseline-ui`, `improve-ui`, `fixing-accessibility`, `fixing-motion-performance`, `fixing-metadata`, `create-design-md`, `extract-taste`, `refine-taste`, canvas, dan alat media software) dari `ibelick/skills` (`ui-skills.com`).
+- `plugins/taste-skill`: skill desain frontend dan copywriting Taste Skill 2.6 (`design-taste-frontend` dan `taste-copywriting` lengkap dengan art direction, aset komponen, dan verifikasi browser responsif lokal) dari `Leonxlnx/taste-skill`.
 - `plugins/master-prompt`: membantu menulis ulang prompt kasar menjadi prompt yang lebih tajam dan terstruktur sebelum dieksekusi.
 - `plugins/svgsmith`: skill vektorisasi gambar raster ke SVG secara lokal menggunakan VTracer + Potrace dengan verifikasi visual.
 - `plugins/nestjs`: skill resmi NestJS (6 skill: `nestjs`, `nestjs-feature`, `nestjs-auth`, `nestjs-data`, `nestjs-testing`, `nestjs-production`) dari `nestjs/agent-skills`.
@@ -84,7 +86,7 @@ Buka Antigravity di PC kedua lalu paste kalimat ini:
   # atau dengan pesan commit sendiri:
   .\scripts\sync.ps1 -Message "harness2: tambah lesson baru"
   ```
-- **Update skill upstream (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`):**
+- **Update skill upstream (`ui-ux-pro-max`, `agent-reach`, `stitch-skills`, `figma-skills`, `craft-skills`, `ui-skills`, `taste-skill`):**
   ```powershell
   .\scripts\update-upstream.ps1
   ```
@@ -106,4 +108,6 @@ Skill pihak ketiga yang disalin atau diadaptasi di repository ini tetap menjadi 
 | `plugins/stitch-skills` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs | Lihat `plugins/stitch-skills/LICENSE` |
 | `plugins/figma-skills` | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Figma | Lihat repository upstream |
 | `plugins/craft-skills` | [hermes-pro/storytold-skills](https://github.com/hermes-pro/storytold-skills) | Storytold / hermes-pro | Lihat `plugins/craft-skills/LICENSE` |
+| `plugins/ui-skills` | [ibelick/skills](https://github.com/ibelick/skills) | Julien Thibeaut (ibelick) | MIT (`plugins/ui-skills/LICENSE`) |
+| `plugins/taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Leonxlnx | MIT (`plugins/taste-skill/LICENSE`) |
 | `plugins/harness2` | Adaptasi dari Harness² (`arXiv:2610.14224`) | Google Research | Adaptasi riset |
