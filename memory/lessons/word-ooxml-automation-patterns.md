@@ -8,7 +8,7 @@ tags:
 domain: workflows
 confidence: high
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-24
 ---
 
 # Word OOXML Automation Patterns with python-docx
@@ -37,6 +37,7 @@ When automating structured Word documents with `python-docx`:
 2. For Arabic chapter-prefixed native captions on Roman-numeral chapter templates, use static chapter prefixes plus `SEQ <Label> \* ARABIC \r 1` (reset per chapter) and define `table of figures` explicitly to match `toc 1`.
 3. To omit page numbers from back matter in both footers and the TOC safely across `F9` refreshes, isolate back matter behind a Next-Page Section Break with an unlinked empty footer, style back-matter titles visually like `Heading 1` without outline level 1, and append right-aligned dot-leader `toc 1` rows below the TOC field.
 4. Always mutate bottom-to-top using text anchors, back up the working file first, and verify `SHA256` hashes of protected originals after every run.
+5. Default to the user's strict formatting standard unless a specific university template explicitly overrides it: `12pt` font size on all elements (including tables, code/JSON blocks, placeholders, and footers), pure black `#000000` text color everywhere (zero gray or muted text), `1.5` line spacing on every paragraph and table cell, and pure white background with zero gray shading (`w:shd`), using clean thin black borders and bold headers instead.
 
 ## Related
 - [[Home]]
