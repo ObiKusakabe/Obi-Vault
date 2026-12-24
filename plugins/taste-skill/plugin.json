@@ -1,0 +1,13 @@
+{
+    "name":  "taste-skill",
+    "displayName":  "Taste Skill",
+    "version":  "2.6.0",
+    "description":  "Taste Skill 2.6 frontend design and copywriting skills (design-taste-frontend and taste-copywriting) with art direction, component assets, and local responsive browser verification vendored from Leonxlnx/taste-skill.",
+    "author":  "Leonxlnx (vendored in Obi-Vault)",
+    "repository":  "https://github.com/Leonxlnx/taste-skill",
+    "suggestedPrompts":  [
+                             "Design and build a distinctive landing page using design-taste-frontend",
+                             "Critique and redesign this generic UI with Taste Skill 2.6 art direction",
+                             "Write concise, high-taste product copy using taste-copywriting"
+                         ]
+}
